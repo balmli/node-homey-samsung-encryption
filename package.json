@@ -1,11 +1,11 @@
 {
     "name": "@balmli/homey-samsung-encryption",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Encryption for older Samsung TVs",
     "main": "dist/lib/index.js",
     "type": "commonjs",
     "engines": {
-        "node": ">=16.0.0"
+        "node": ">=24"
     },
     "scripts": {
         "prebuild": "del dist/",
@@ -28,7 +28,11 @@
     "homepage": "https://github.com/balmli/node-homey-samsung-encryption#readme",
     "license": "ISC",
     "devDependencies": {
-        "cpy-cli": "^4.2.0",
-        "del-cli": "^3.0.0"
+        "cpy-cli": "^7.0.0",
+        "del-cli": "^8.0.1"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org/"
     }
 }
